@@ -1,0 +1,23 @@
+name: attach-release-apk
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  attach:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download and verify
+        run: |
+          curl -fL --retry 3 -o lumi-play-v2.5.0-11.apk "https://drive.usercontent.google.com/download?id=1cR6TdCPnbW-EmGNcjSHX6Eb3nMOeMxJZ&export=download&confirm=t"
+          echo "923b97113c5d0a5af17a128b54b8b765dfe13fa0a74b8da1e744cb9c8fc3b532  lumi-play-v2.5.0-11.apk" | sha256sum -c -
+          ls -l lumi-play-v2.5.0-11.apk
+      - name: Attach to release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -fsSL -X POST \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Content-Type: application/vnd.android.package-archive" \
+            --data-binary @lumi-play-v2.5.0-11.apk \
+            "https://uploads.github.com/repos/myc3904-prog/lumi-play-releases/releases/500677765/assets?name=lumi-play-v2.5.0-11.apk"
