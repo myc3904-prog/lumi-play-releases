@@ -4,25 +4,27 @@
 
 ## 최신 버전
 
-- 버전: **v2.4.1 (build 10)** · 패키지 `kr.family.kidsplay.v2`
-- 파일: `lumi-play-v2.4.1-10.apk`
-- 크기: 154,018,748 바이트
-- SHA-256: `1776c1d72180a089ca5635bd3f8ddaab10b445eafb9d37267d78d028e62b1b66`
-- 내려받기: https://github.com/myc3904-prog/lumi-play-releases/releases/download/v2.4.1-10/lumi-play-v2.4.1-10.apk
-- 릴리스 노트: https://github.com/myc3904-prog/lumi-play-releases/releases/tag/v2.4.1-10
+- 버전: **v2.5.0 (build 11)** · 패키지 `kr.family.kidsplay.v2`
+- 파일: `lumi-play-v2.5.0-11.apk`
+- 크기: 155,961,533 바이트
+- SHA-256: `923b97113c5d0a5af17a128b54b8b765dfe13fa0a74b8da1e744cb9c8fc3b532`
+- 내려받기: https://github.com/myc3904-prog/lumi-play-releases/releases/download/v2.5.0-11/lumi-play-v2.5.0-11.apk
+- 릴리스 노트: https://github.com/myc3904-prog/lumi-play-releases/releases/tag/v2.5.0-11
 
 ## 설치 안내
 
 1. 위 내려받기 링크에서 APK를 받습니다.
 2. 안드로이드에서 이 출처(브라우저 또는 파일 관리자)의 앱 설치를 허용합니다.
-3. 설치 화면에서 직접 확인해 설치합니다. 이미 v2.4.1 이전 버전이 설치되어 있다면 서명이 같아 덮어 설치로 기록이 유지됩니다.
+3. 설치 화면에서 직접 확인해 설치합니다. 이미 v2.5.0 이전 버전이 설치되어 있다면 서명이 같아 덮어 설치로 기록이 유지됩니다.
 
 ## 이전 버전
 
+- [v2.4.1 (build 10)](https://github.com/myc3904-prog/lumi-play-releases/releases/tag/v2.4.1-10)
 - [v2.4.0 (build 9)](https://github.com/myc3904-prog/lumi-play-releases/releases/tag/v2.4.0-9)
 - v2.3.2 (build 7): Google Drive 배포본 (이 저장소 이전 배포)
 
 ## 릴리스
 
+- [v2.5.0 (build 11)](https://github.com/myc3904-prog/lumi-play-releases/releases/tag/v2.5.0-11) — 2026-12-28
 - [v2.4.1 (build 10)](https://github.com/myc3904-prog/lumi-play-releases/releases/tag/v2.4.1-10) — 2026-12-28
 - [v2.4.0 (build 9)](https://github.com/myc3904-prog/lumi-play-releases/releases/tag/v2.4.0-9) — 2026-12-28
