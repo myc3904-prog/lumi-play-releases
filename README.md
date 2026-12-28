@@ -1,2 +1,27 @@
-# lumi-play-releases
-루미의 놀이(Lumi Play) 공식 Android APK 배포 저장소 (소스 비공개)
+# 루미의 놀이 (Lumi Play) 공식 APK 배포
+
+만 1~7세 가족용 오프라인 놀이 앱 **루미의 놀이**의 공식 Android APK를 배포하는 저장소입니다. 앱 소스 코드는 비공개입니다.
+
+## 최신 버전
+
+- 버전: **v2.4.0 (build 9)** · 패키지 `kr.family.kidsplay.v2`
+- 파일: `lumi-play-v2.4.0-9.apk`
+- 크기: 153,165,712 바이트
+- SHA-256: `acf660a742595b08cd180e3b712a0d2399b3468eacab60e2658662b0d9535b7c`
+- 내려받기: https://github.com/myc3904-prog/lumi-play-releases/releases/download/v2.4.0-9/lumi-play-v2.4.0-9.apk
+- 릴리스 노트: https://github.com/myc3904-prog/lumi-play-releases/releases/tag/v2.4.0-9
+
+## 설치 안내
+
+1. 위 내려받기 링크에서 APK를 받습니다.
+2. 안드로이드에서 이 출처(브라우저 또는 파일 관리자)의 앱 설치를 허용합니다.
+3. 설치 화면에서 직접 확인해 설치합니다. 이미 v2.4.0 이전 버전이 설치되어 있다면 서명이 같아 덮어 설치로 기록이 유지됩니다.
+
+## 이전 버전
+
+- v2.3.2 (build 7): Google Drive 배포본 (이 저장소 이전 배포)
+
+## 릴리스
+
+- [v2.4.0 (build 9)](https://github.com/myc3904-prog/lumi-play-releases/releases/tag/v2.4.0-9) — 2026-12-28
+
