@@ -1,0 +1,27 @@
+name: attach-release-apk
+on:
+  workflow_dispatch:
+    inputs:
+      url: {required: true}
+      asset: {required: true}
+      rid: {required: true}
+      sha: {required: true}
+permissions:
+  contents: write
+jobs:
+  attach:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          U: ${{ inputs.url }}
+          A: ${{ inputs.asset }}
+          S: ${{ inputs.sha }}
+        run: |
+          curl -L --fail --retry 3 -o $A "$U"
+          echo "$S  $A" | sha256sum -c -
+          ls -l $A
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          A: ${{ inputs.asset }}
+          R: ${{ inputs.rid }}
+        run: gh api --method POST -H "Content-Type: application/vnd.android.package-archive" --input $A "https://uploads.github.com/repos/${{ github.repository }}/releases/$R/assets?name=$A"
