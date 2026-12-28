@@ -24,4 +24,5 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           A: ${{ inputs.asset }}
           R: ${{ inputs.rid }}
-        run: gh api --method POST -H "Content-Type: application/vnd.android.package-archive" --input $A "https://uploads.github.com/repos/${{ github.repository }}/releases/$R/assets?name=$A"
+        run: |
+          gh api --method POST -H "Content-Type: application/vnd.android.package-archive" --input $A "https://uploads.github.com/repos/${{ github.repository }}/releases/$R/assets?name=$A"
