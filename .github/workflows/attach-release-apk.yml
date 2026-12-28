@@ -16,4 +16,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release upload 500538593 lumi-play-v2.4.1-10.apk --repo myc3904-prog/lumi-play-releases --clobber
+          curl -fsSL -X POST \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Content-Type: application/vnd.android.package-archive" \
+            --data-binary @lumi-play-v2.4.1-10.apk \
+            "https://uploads.github.com/repos/myc3904-prog/lumi-play-releases/releases/500538593/assets?name=lumi-play-v2.4.1-10.apk"
