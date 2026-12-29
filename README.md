@@ -1,15 +1,15 @@
-# 루미의 놀이 (Lumi Play) 공식 APK 배포
+# 도토싹 놀이 (Dotossak Play) 공식 APK 배포
 
-만 1~7세 가족용 오프라인 놀이 앱 **루미의 놀이**의 공식 Android APK를 배포하는 저장소입니다. 앱 소스 코드는 비공개입니다.
+만 1~7세 가족용 오프라인 놀이 앱 **도토싹 놀이**의 공식 Android APK를 배포하는 저장소입니다. 앱 소스 코드는 비공개입니다.
 
 ## 최신 버전
 
-- 버전: **v2.5.6 (build 17)** · 패키지 `kr.family.kidsplay.v2`
-- 파일: `lumi-play-v2.5.6-17.apk`
-- 크기: 238,776,645 바이트
-- SHA-256: `e78b45b753d552cd648c3edb28e3e77506397698e6cac21ba3e7015eca04f4c5`
-- 내려받기: https://github.com/myc3904-prog/lumi-play-releases/releases/download/v2.5.6-17/lumi-play-v2.5.6-17.apk
-- 릴리스 노트: https://github.com/myc3904-prog/lumi-play-releases/releases/tag/v2.5.6-17
+- 버전: **v2.5.7 (build 18)** · 패키지 `kr.family.kidsplay.v2`
+- 파일: `lumi-play-v2.5.7-18.apk`
+- 크기: 238,776,649 바이트
+- SHA-256: `7f5dfe9a14ea3fdd7f9d931bbb6844bcd69260f6830c14bb7d9de4a1ab7c836b`
+- 내려받기: https://github.com/myc3904-prog/lumi-play-releases/releases/download/v2.5.7-18/lumi-play-v2.5.7-18.apk
+- 릴리스 노트: https://github.com/myc3904-prog/lumi-play-releases/releases/tag/v2.5.7-18
 
 ## 설치 안내
 
@@ -19,6 +19,7 @@
 
 ## 이전 버전
 
+- [v2.5.6 (build 17)](https://github.com/myc3904-prog/lumi-play-releases/releases/tag/v2.5.6-17)
 - [v2.5.5 (build 16)](https://github.com/myc3904-prog/lumi-play-releases/releases/tag/v2.5.5-16)
 - [v2.5.4 (build 15)](https://github.com/myc3904-prog/lumi-play-releases/releases/tag/v2.5.4-15)
 - [v2.5.3 (build 14)](https://github.com/myc3904-prog/lumi-play-releases/releases/tag/v2.5.3-14)
@@ -31,6 +32,7 @@
 
 ## 릴리스
 
+- [v2.5.7 (build 18)](https://github.com/myc3904-prog/lumi-play-releases/releases/tag/v2.5.7-18) — 2026-12-29
 - [v2.5.6 (build 17)](https://github.com/myc3904-prog/lumi-play-releases/releases/tag/v2.5.6-17) — 2026-12-29
 - [v2.5.5 (build 16)](https://github.com/myc3904-prog/lumi-play-releases/releases/tag/v2.5.5-16) — 2026-12-29
 - [v2.5.4 (build 15)](https://github.com/myc3904-prog/lumi-play-releases/releases/tag/v2.5.4-15) — 2026-12-29
