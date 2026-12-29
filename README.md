@@ -4,12 +4,12 @@
 
 ## 최신 버전
 
-- 버전: **v2.5.8 (build 19)** · 패키지 `kr.family.kidsplay.v2`
-- 파일: `lumi-play-v2.5.8-19.apk`
-- 크기: 239,041,090 바이트
-- SHA-256: `305698db15266eb9c162dce2e2eeb09148badc225c5d05f6f7e82953b459bcc7`
-- 내려받기: https://github.com/myc3904-prog/lumi-play-releases/releases/download/v2.5.8-19/lumi-play-v2.5.8-19.apk
-- 릴리스 노트: https://github.com/myc3904-prog/lumi-play-releases/releases/tag/v2.5.8-19
+- 버전: **v2.5.9 (build 20)** · 패키지 `kr.family.kidsplay.v2`
+- 파일: `lumi-play-v2.5.9-20.apk`
+- 크기: 239,942,890 바이트
+- SHA-256: `c89797909a2bcf415befaeaaf2c40ce1ce198e5b3177d62714430a9ff0b98ea4`
+- 내려받기: https://github.com/myc3904-prog/lumi-play-releases/releases/download/v2.5.9-20/lumi-play-v2.5.9-20.apk
+- 릴리스 노트: https://github.com/myc3904-prog/lumi-play-releases/releases/tag/v2.5.9-20
 
 ## 설치 안내
 
@@ -19,6 +19,7 @@
 
 ## 이전 버전
 
+- [v2.5.8 (build 19)](https://github.com/myc3904-prog/lumi-play-releases/releases/tag/v2.5.8-19)
 - [v2.5.7 (build 18)](https://github.com/myc3904-prog/lumi-play-releases/releases/tag/v2.5.7-18)
 - [v2.5.6 (build 17)](https://github.com/myc3904-prog/lumi-play-releases/releases/tag/v2.5.6-17)
 - [v2.5.5 (build 16)](https://github.com/myc3904-prog/lumi-play-releases/releases/tag/v2.5.5-16)
@@ -33,6 +34,7 @@
 
 ## 릴리스
 
+- [v2.5.9 (build 20)](https://github.com/myc3904-prog/lumi-play-releases/releases/tag/v2.5.9-20) — 2026-12-29
 - [v2.5.8 (build 19)](https://github.com/myc3904-prog/lumi-play-releases/releases/tag/v2.5.8-19) — 2026-12-29
 - [v2.5.7 (build 18)](https://github.com/myc3904-prog/lumi-play-releases/releases/tag/v2.5.7-18) — 2026-12-29
 - [v2.5.6 (build 17)](https://github.com/myc3904-prog/lumi-play-releases/releases/tag/v2.5.6-17) — 2026-12-29
